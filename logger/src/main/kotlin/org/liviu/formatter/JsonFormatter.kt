@@ -17,13 +17,14 @@ class JsonFormatter : Formatter {
     override fun formatMessage(name: String, logLevel: LogLevel, message: String, args: Array<out Any>): String {
         val msg = if (args != null) fillArgs(message, args) else message
         val time = java.time.LocalTime.now().toString()
+        val cleanMessage = message.replace("\n", " ")
         
         return Json.encodeToString(
             StructuredLog(
                 time = time,
                 level = logLevel.name,
                 logger = name,
-                message = msg,
+                message = cleanMessage,
                 randomMessage = Formatter.RANDOM_MESSAGES.getValue(logLevel).random()
             )
         )
