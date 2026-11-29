@@ -1,14 +1,11 @@
 package org.liviu.formatter
-
 import org.liviu.logger.LogLevel
-import java.time.LocalTime
 import java.time.format.DateTimeFormatter
 
-class Formatter(format: String) {
+interface Formatter {
     companion object {
-        var format = "[%t] [%l] %n: %m, %r"
         var TIME_FORMAT = DateTimeFormatter.ofPattern("HH:mm:ss")
-        private val RANDOM_MESSAGES = mapOf(
+        val RANDOM_MESSAGES = mapOf(
             LogLevel.TRACE to listOf(
                 "Entering method",
                 "Step completed",
@@ -32,27 +29,8 @@ class Formatter(format: String) {
         )
     }
     
-    init {
-        Companion.format = format
-    }
-    
-    constructor() : this(Companion.format) {
-    }
-    
-    public fun formatMessage(name: String, logLevel: LogLevel, message: String, args: Array<out Any>): String{
-        val time = LocalTime.now().format(TIME_FORMAT)
-        val randomMessage = RANDOM_MESSAGES.getValue(logLevel).random()
-        
-        val msg = if (args != null) fillArgs(message, args) else message
-        
-        return format.replace("%t", time)
-            .replace("%l", logLevel.name)
-            .replace("%n", name)
-            .replace("%m", msg)
-            .replace("%r", randomMessage)
-    }
-
-    private fun fillArgs(message: String, args: Array<out Any>): String {
+    public fun formatMessage(name: String, logLevel: org.liviu.logger.LogLevel, message: String, args: Array<out Any>): String
+    fun fillArgs(message: String, args: Array<out Any>): String{
         val sb = StringBuilder()
         var next = 0
         var i = 0
@@ -70,5 +48,5 @@ class Formatter(format: String) {
         }
         while (next < args.size) sb.append(' ').append(args[next++])   // leftover args
         return sb.toString()
-}
+    }
 }

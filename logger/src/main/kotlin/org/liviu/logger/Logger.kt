@@ -1,8 +1,7 @@
 package org.liviu.logger
 
-import kotlin.random.Random
-import kotlin.random.nextInt
 import org.liviu.sink.*
+import org.liviu.formatter.PatternFormatter
 import org.liviu.formatter.Formatter
 
 
@@ -14,7 +13,7 @@ enum class LogLevel {
 
 class Logger(private val name: String, private val formatter: Formatter, private val sink: Sink) {
 
-    constructor(name: String): this(name, Formatter(), ConsoleSink()) {
+    constructor(name: String): this(name, PatternFormatter(), ConsoleSink()) {
     }
         
     companion object {
