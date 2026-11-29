@@ -8,12 +8,19 @@ import org.liviu.ai.aiclient.AiConnectorException
 import org.liviu.ai.individual.Toolbox
 import com.fasterxml.jackson.databind.ObjectMapper
 import com.fasterxml.jackson.core.JsonProcessingException
+import org.liviu.formatter.Formatter
+import org.liviu.sink.MultiSink
+import org.liviu.sink.ConsoleSink
+import org.liviu.sink.FileSink
 
 
 
 class Agent(private val name: String, private val personality: String, private val memory: Memory, private val client: AiClient) {
     companion object{
-        val logger = Logger("logger")
+        val logger = Logger("logger",
+            Formatter(),
+            MultiSink(listOf(ConsoleSink(), FileSink()))
+        )
         val toolbox = Toolbox()
         private val mapper = ObjectMapper()
     }
