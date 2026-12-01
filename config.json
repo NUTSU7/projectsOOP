@@ -1,0 +1,9 @@
+{
+  "log": {
+    "level": "INFO",
+    "sinks": ["console", "file"],
+    "file": "/Users/liviu/UTM/OOP/logs/logs.txt",
+    "format": "pattern",
+    "pattern": "[%t] [%l] %n: %m"
+  }
+}

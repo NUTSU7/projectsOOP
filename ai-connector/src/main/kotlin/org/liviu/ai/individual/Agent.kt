@@ -10,6 +10,7 @@ import org.liviu.sink.MultiSink
 import org.liviu.sink.ConsoleSink
 import org.liviu.sink.FileSink
 import org.liviu.formatter.JsonFormatter
+import java.io.File
 
 
 
@@ -17,7 +18,7 @@ class Agent(private val name: String, private val personality: String, private v
     companion object{
         val logger = Logger("logger",
             JsonFormatter(),
-            MultiSink(listOf(ConsoleSink(), FileSink()))
+            MultiSink(listOf(ConsoleSink(), FileSink(File("/Users/liviu/UTM/OOP/logs/logs.txt"))))
         )
         val toolbox = Toolbox()
         private val mapper = ObjectMapper()
