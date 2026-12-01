@@ -5,21 +5,17 @@ import org.liviu.logger.Logger
 import org.liviu.ai.aiclient.AiConnectorException
 import com.fasterxml.jackson.databind.ObjectMapper
 import com.fasterxml.jackson.core.JsonProcessingException
-import org.liviu.formatter.PatternFormatter
-import org.liviu.sink.MultiSink
-import org.liviu.sink.ConsoleSink
-import org.liviu.sink.FileSink
+import org.liviu.formatter.*
+import org.liviu.sink.*
 import org.liviu.formatter.JsonFormatter
 import java.io.File
+import org.liviu.config.Log
 
 
 
 class Agent(private val name: String, private val personality: String, private val memory: Memory, private val client: AiClient) {
     companion object{
-        val logger = Logger("logger",
-            JsonFormatter(),
-            MultiSink(listOf(ConsoleSink(), FileSink(File("/Users/liviu/UTM/OOP/logs/logs.txt"))))
-        )
+        val logger = Log.factory.create("Agent")
         val toolbox = Toolbox()
         private val mapper = ObjectMapper()
     }
