@@ -1,4 +1,4 @@
-package org.liviu.carstation
+package org.liviu.carstation.car.carreader
 
 import org.liviu.config.Config
 import org.liviu.config.ConfigException

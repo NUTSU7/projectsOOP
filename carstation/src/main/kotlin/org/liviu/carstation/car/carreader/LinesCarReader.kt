@@ -1,7 +1,12 @@
-package org.liviu.carstation.car
+package org.liviu.carstation.car.carreader
 
+import org.liviu.carstation.car.Car
+import org.liviu.carstation.car.CarType
+import org.liviu.carstation.car.InvalidCarException
+import org.liviu.carstation.car.Passangers
 import org.liviu.config.Log
 import java.io.File
+import kotlin.collections.plusAssign
 
 class LinesCarReader(private val file: File) : CarReader {
     private val log = Log.factory.create("LinesCarReader")

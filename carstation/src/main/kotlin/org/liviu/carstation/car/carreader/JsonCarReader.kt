@@ -1,9 +1,12 @@
-package org.liviu.carstation.car
+package org.liviu.carstation.car.carreader
 
 import java.io.File
 import kotlinx.serialization.json.*
 import org.liviu.config.Log
 import org.liviu.carstation.car.Car
+import org.liviu.carstation.car.CarType
+import org.liviu.carstation.car.InvalidCarException
+import org.liviu.carstation.car.Passangers
 
 class JsonCarReader(private val file: File) : CarReader {
     private val log = Log.factory.create("JsonCarReader")

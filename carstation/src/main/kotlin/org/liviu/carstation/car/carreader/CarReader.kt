@@ -1,4 +1,4 @@
-package org.liviu.carstation.car
+package org.liviu.carstation.car.carreader
 import org.liviu.carstation.car.Car
 
 interface CarReader {
