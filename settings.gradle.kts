@@ -4,4 +4,4 @@ plugins {
 }
 
 rootProject.name = "OOP"
-include("logger", "ai-connector", "main-app")
+include("logger", "ai-connector", "main-app", "carstation")
