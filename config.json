@@ -1,9 +1,16 @@
 {
+  "input": "cars.txt",
   "log": {
     "level": "INFO",
     "sinks": ["console", "file"],
-    "file": "/Users/liviu/UTM/OOP/logs/logs.txt",
+    "file": "logs/app.log",
     "format": "pattern",
     "pattern": "[%t] [%l] %n: %m"
+  },
+  "station": {
+    "north": "ELECTRIC PEOPLE circular 8",
+    "south": "ELECTRIC ROBOTS linked 0",
+    "express": "GAS PEOPLE circular 4",
+    "pump-kin": "GAS ROBOTS array 8"
   }
 }

@@ -27,6 +27,9 @@ class Config(private val data: Map<String, String>) {
                 }
             }.toMap()
     }
+    
+    fun withPrefix(prefix: String): Map<String, String> =
+        data.filterKeys { it.startsWith(prefix) }
 
     operator fun get(key: String): String? = data[key]
 
