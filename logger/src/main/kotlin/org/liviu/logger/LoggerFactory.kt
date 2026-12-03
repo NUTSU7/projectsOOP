@@ -9,6 +9,7 @@ import kotlinx.serialization.json.*
 class LoggerFactory(private val config: Config) {
     private val formatter: Formatter
     private val sink: Sink
+    private val closeables = mutableListOf<AutoCloseable>()
 
     init {
         val levelName = config.getOr("log.level", "INFO")
@@ -26,12 +27,14 @@ class LoggerFactory(private val config: Config) {
         sink = MultiSink(sinkNames.map { name ->
             when (name) {
                 "console" -> ConsoleSink()
-                "file" -> FileSink(
-                    File(
-                        config["log.file"]
-                            ?: throw ConfigException("log.sinks has 'file' but log.file is missing")
+                "file" -> AsyncSink(
+                    FileSink(
+                        File(
+                            config["log.file"]
+                                ?: throw ConfigException("log.sinks has 'file' but log.file is missing")
+                        )
                     )
-                )
+                ).also { closeables += it }
 
                 else -> throw ConfigException("Unknown sink: $name")
             }
@@ -39,4 +42,6 @@ class LoggerFactory(private val config: Config) {
     }
 
     fun create(name: String): Logger = Logger(name, formatter, sink)
+
+    fun close() = closeables.forEach { it.close() }
 }

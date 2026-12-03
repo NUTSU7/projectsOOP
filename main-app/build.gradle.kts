@@ -10,6 +10,7 @@ repositories {
 dependencies {
     implementation(project(":logger"))
     implementation(project(":ai-connector"))
+    implementation(project(":carstation"))
     implementation(libs.guava)
 }
 

@@ -1,0 +1,54 @@
+{"time":"00:57:32.111030","level":"ERROR","logger":"Main","message":"skipping station: station.east: unknown queue type 'teleport'","randomMessage":"Operation failed"}
+{"time":"00:57:32.118442","level":"ERROR","logger":"Main","message":"skipping station: station.west: unknown fuel 'DIESEL'","randomMessage":"Something went wrong"}
+{"time":"00:57:32.119843","level":"ERROR","logger":"Main","message":"skipping station: station.south: needs a positive capacity","randomMessage":"Something went wrong"}
+{"time":"00:57:32.125776","level":"ERROR","logger":"LinesCarReader","message":"car 8: bad consumption 'lots'","randomMessage":"Operation failed"}
+{"time":"00:57:32.126129","level":"ERROR","logger":"LinesCarReader","message":"car 14: unknown type HYDROGEN","randomMessage":"Operation failed"}
+{"time":"00:57:32.126393","level":"ERROR","logger":"LinesCarReader","message":"car 19: unknown type HYDROGEN","randomMessage":"Invalid input"}
+{"time":"00:57:32.126616","level":"ERROR","logger":"LinesCarReader","message":"car 24: bad consumption 'lots'","randomMessage":"Invalid input"}
+{"time":"00:57:32.128608","level":"ERROR","logger":"LinesCarReader","message":"line 34: expected 5 fields, got 4","randomMessage":"Invalid input"}
+{"time":"00:57:32.133038","level":"ERROR","logger":"Main","message":"no station can take car 1","randomMessage":"Something went wrong"}
+{"time":"00:57:32.133167","level":"ERROR","logger":"Main","message":"no station can take car 2","randomMessage":"Invalid input"}
+{"time":"00:57:32.134989","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 5","randomMessage":"Something unexpected happened"}
+{"time":"00:57:32.135090","level":"ERROR","logger":"Main","message":"no station can take car 5","randomMessage":"Operation failed"}
+{"time":"00:57:32.135171","level":"ERROR","logger":"Main","message":"no station can take car 6","randomMessage":"Operation failed"}
+{"time":"00:57:32.135265","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 7","randomMessage":"Continuing anyway"}
+{"time":"00:57:32.135344","level":"ERROR","logger":"Main","message":"no station can take car 7","randomMessage":"Invalid input"}
+{"time":"00:57:32.135419","level":"ERROR","logger":"Main","message":"no station can take car 9","randomMessage":"Something went wrong"}
+{"time":"00:57:32.135493","level":"ERROR","logger":"Main","message":"no station can take car 11","randomMessage":"Invalid input"}
+{"time":"00:57:32.135575","level":"ERROR","logger":"Main","message":"no station can take car 12","randomMessage":"Operation failed"}
+{"time":"00:57:32.135649","level":"ERROR","logger":"Main","message":"no station can take car 13","randomMessage":"Invalid input"}
+{"time":"00:57:32.135727","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 15","randomMessage":"Value looks unusual"}
+{"time":"00:57:32.135802","level":"ERROR","logger":"Main","message":"no station can take car 15","randomMessage":"Operation failed"}
+{"time":"00:57:32.135884","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 16","randomMessage":"Value looks unusual"}
+{"time":"00:57:32.136002","level":"ERROR","logger":"Main","message":"no station can take car 16","randomMessage":"Operation failed"}
+{"time":"00:57:32.136089","level":"ERROR","logger":"Main","message":"no station can take car 17","randomMessage":"Operation failed"}
+{"time":"00:57:32.136169","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 18","randomMessage":"Value looks unusual"}
+{"time":"00:57:32.136251","level":"ERROR","logger":"Main","message":"no station can take car 18","randomMessage":"Something went wrong"}
+{"time":"00:57:32.136344","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 20","randomMessage":"Continuing anyway"}
+{"time":"00:57:32.136458","level":"ERROR","logger":"Main","message":"no station can take car 20","randomMessage":"Something went wrong"}
+{"time":"00:57:32.136610","level":"WARN","logger":"Dispatcher","message":"Station tiny is full, trying the next one for car 21","randomMessage":"Continuing anyway"}
+{"time":"00:57:32.136692","level":"ERROR","logger":"Main","message":"no station can take car 21","randomMessage":"Something went wrong"}
+{"time":"00:57:32.136771","level":"ERROR","logger":"Main","message":"no station can take car 22","randomMessage":"Invalid input"}
+{"time":"00:57:32.136846","level":"WARN","logger":"Dispatcher","message":"Station tiny is full, trying the next one for car 23","randomMessage":"Continuing anyway"}
+{"time":"00:57:32.136930","level":"ERROR","logger":"Main","message":"no station can take car 23","randomMessage":"Invalid input"}
+{"time":"00:57:32.137003","level":"ERROR","logger":"Main","message":"no station can take car 25","randomMessage":"Invalid input"}
+{"time":"00:57:32.137071","level":"WARN","logger":"Dispatcher","message":"Station tiny is full, trying the next one for car 26","randomMessage":"Something unexpected happened"}
+{"time":"00:57:32.137142","level":"ERROR","logger":"Main","message":"no station can take car 26","randomMessage":"Invalid input"}
+{"time":"00:57:32.137223","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 27","randomMessage":"Value looks unusual"}
+{"time":"00:57:32.137299","level":"ERROR","logger":"Main","message":"no station can take car 27","randomMessage":"Something went wrong"}
+{"time":"00:57:32.137364","level":"ERROR","logger":"Main","message":"no station can take car 28","randomMessage":"Operation failed"}
+{"time":"00:57:32.137431","level":"ERROR","logger":"Main","message":"no station can take car 29","randomMessage":"Operation failed"}
+{"time":"00:57:32.137498","level":"ERROR","logger":"Main","message":"no station can take car 30","randomMessage":"Invalid input"}
+{"time":"00:57:32.137565","level":"WARN","logger":"Dispatcher","message":"Station tiny is full, trying the next one for car 31","randomMessage":"Value looks unusual"}
+{"time":"00:57:32.137639","level":"ERROR","logger":"Main","message":"no station can take car 31","randomMessage":"Invalid input"}
+{"time":"00:57:32.137716","level":"WARN","logger":"Dispatcher","message":"Station north is full, trying the next one for car 32","randomMessage":"Continuing anyway"}
+{"time":"00:57:32.137782","level":"ERROR","logger":"Main","message":"no station can take car 32","randomMessage":"Something went wrong"}
+{"time":"00:57:32.137846","level":"ERROR","logger":"Main","message":"no station can take car 33","randomMessage":"Operation failed"}
+{"time":"00:57:32.137918","level":"WARN","logger":"Dispatcher","message":"Station tiny is full, trying the next one for car 35","randomMessage":"Continuing anyway"}
+{"time":"00:57:32.137977","level":"ERROR","logger":"Main","message":"no station can take car 35","randomMessage":"Invalid input"}
+{"time":"00:57:32.138125","level":"INFO","logger":"ElectricStation","message":"Refueling electric car 3","randomMessage":"Everything looks good"}
+{"time":"00:57:32.138193","level":"INFO","logger":"ElectricStation","message":"Refueling electric car 4","randomMessage":"Everything looks good"}
+{"time":"00:57:32.138330","level":"INFO","logger":"CarStation","message":"Station north: all cars served","randomMessage":"Everything looks good"}
+{"time":"00:57:32.138457","level":"INFO","logger":"GasStation","message":"Refueling gas car 10","randomMessage":"Operation completed"}
+{"time":"00:57:32.138530","level":"INFO","logger":"CarStation","message":"Station tiny: all cars served","randomMessage":"Operation completed"}
+{"time":"00:57:32.138640","level":"INFO","logger":"Dispatcher","message":"Finished: 3 cars dispatched","randomMessage":"Everything looks good"}

@@ -1,0 +1,87 @@
+[ERROR] LinesCarReader: car 8: bad consumption 'lots'
+[ERROR] LinesCarReader: car 14: unknown type HYDROGEN
+[ERROR] LinesCarReader: car 19: unknown type HYDROGEN
+[ERROR] LinesCarReader: car 24: bad consumption 'lots'
+[ERROR] LinesCarReader: line 34: expected 5 fields, got 4
+[INFO] ElectricStation: Refueling electric car 3
+[INFO] ElectricStation: Refueling electric car 4
+[INFO] ElectricStation: Refueling electric car 5
+[INFO] CarStation: Station north: all cars served
+[INFO] RobotDinner: Serving dinner to robots in car 2
+[INFO] ElectricStation: Refueling electric car 2
+[INFO] CarStation: Station south: all cars served
+[INFO] CarStation: Station express: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 1
+[INFO] GasStation: Refueling gas car 1
+[INFO] CarStation: Station east: all cars served
+[INFO] CarStation: Station west: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 7
+[INFO] ElectricStation: Refueling electric car 7
+[INFO] CarStation: Station north: all cars served
+[INFO] RobotDinner: Serving dinner to robots in car 9
+[INFO] ElectricStation: Refueling electric car 9
+[INFO] CarStation: Station south: all cars served
+[INFO] GasStation: Refueling gas car 10
+[INFO] CarStation: Station express: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 11
+[INFO] GasStation: Refueling gas car 11
+[INFO] CarStation: Station east: all cars served
+[INFO] RobotDinner: Serving dinner to robots in car 6
+[INFO] GasStation: Refueling gas car 6
+[INFO] CarStation: Station west: all cars served
+[INFO] ElectricStation: Refueling electric car 15
+[INFO] ElectricStation: Refueling electric car 16
+[INFO] CarStation: Station north: all cars served
+[INFO] RobotDinner: Serving dinner to robots in car 17
+[INFO] ElectricStation: Refueling electric car 17
+[INFO] CarStation: Station south: all cars served
+[INFO] CarStation: Station express: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 12
+[INFO] GasStation: Refueling gas car 12
+[INFO] PeopleDinner: Serving dinner to people in car 13
+[INFO] GasStation: Refueling gas car 13
+[INFO] CarStation: Station east: all cars served
+[INFO] CarStation: Station west: all cars served
+[INFO] ElectricStation: Refueling electric car 18
+[INFO] ElectricStation: Refueling electric car 20
+[INFO] CarStation: Station north: all cars served
+[INFO] CarStation: Station south: all cars served
+[INFO] GasStation: Refueling gas car 21
+[INFO] GasStation: Refueling gas car 23
+[INFO] CarStation: Station express: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 22
+[INFO] GasStation: Refueling gas car 22
+[INFO] CarStation: Station east: all cars served
+[INFO] CarStation: Station west: all cars served
+[INFO] ElectricStation: Refueling electric car 27
+[INFO] CarStation: Station north: all cars served
+[INFO] RobotDinner: Serving dinner to robots in car 28
+[INFO] ElectricStation: Refueling electric car 28
+[INFO] RobotDinner: Serving dinner to robots in car 29
+[INFO] ElectricStation: Refueling electric car 29
+[INFO] CarStation: Station south: all cars served
+[INFO] GasStation: Refueling gas car 26
+[INFO] CarStation: Station express: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 25
+[INFO] GasStation: Refueling gas car 25
+[INFO] CarStation: Station east: all cars served
+[INFO] CarStation: Station west: all cars served
+[INFO] PeopleDinner: Serving dinner to people in car 32
+[INFO] ElectricStation: Refueling electric car 32
+[INFO] CarStation: Station north: all cars served
+[INFO] CarStation: Station south: all cars served
+[INFO] GasStation: Refueling gas car 31
+[INFO] GasStation: Refueling gas car 35
+[INFO] CarStation: Station express: all cars served
+[INFO] CarStation: Station east: all cars served
+[INFO] RobotDinner: Serving dinner to robots in car 30
+[INFO] GasStation: Refueling gas car 30
+[INFO] RobotDinner: Serving dinner to robots in car 33
+[INFO] GasStation: Refueling gas car 33
+[INFO] CarStation: Station west: all cars served
+[INFO] CarStation: Station north: all cars served
+[INFO] CarStation: Station south: all cars served
+[INFO] CarStation: Station express: all cars served
+[INFO] CarStation: Station east: all cars served
+[INFO] CarStation: Station west: all cars served
+[INFO] Dispatcher: Finished: 30 cars dispatched

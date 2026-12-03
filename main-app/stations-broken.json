@@ -1,0 +1,17 @@
+{
+  "input": "cars.txt",
+  "serve": { "every": 5 },
+  "log": {
+    "level": "TRACE",
+    "sinks": ["console", "file"],
+    "file": "broken.log",
+    "format": "json"
+  },
+  "station": {
+    "north": "ELECTRIC PEOPLE circular 2",
+    "east": "GAS PEOPLE teleport",
+    "west": "DIESEL ROBOTS linked",
+    "south": "GAS ROBOTS circular",
+    "tiny": "GAS NONE circular 1"
+  }
+}

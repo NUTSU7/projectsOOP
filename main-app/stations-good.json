@@ -1,0 +1,18 @@
+{
+  "input": "cars.txt",
+  "serve": { "every": 5 },
+  "log": {
+    "level": "INFO",
+    "sinks": ["console", "file"],
+    "file": "stations.log",
+    "format": "pattern",
+    "pattern": "[%l] %n: %m"
+  },
+  "station": {
+    "north": "ELECTRIC PEOPLE circular 8",
+    "south": "ELECTRIC ROBOTS linked",
+    "express": "GAS NONE circular 4",
+    "east": "GAS PEOPLE linked",
+    "west": "GAS ROBOTS circular 8"
+  }
+}
